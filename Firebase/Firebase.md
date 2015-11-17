@@ -4,4 +4,4 @@
 
 ## Android
 
-* [Understanding Security](./Firebase/Android/UnderstandingSecurity.md)
+* [Understanding Security](./Firebase/Android/UnderstandingSecurity)
