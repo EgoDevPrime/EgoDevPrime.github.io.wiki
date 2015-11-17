@@ -2,4 +2,4 @@
 
 ## Software Development
 
-* [Firebase](./Firebase/Firebase.md)
+* [Firebase](./Firebase/Firebase)
